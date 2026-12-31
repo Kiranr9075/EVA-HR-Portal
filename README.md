@@ -1,3 +1,6 @@
+![EVA Backend Tests](https://github.com/Kiranr9075/EVA-HR-Portal/actions/workflows/backend-tests.yml/badge.svg)
+
+# EVA – AI-Powered HR Management Portal
 ## Application Screenshots
 
 ### 1. Dashboard
