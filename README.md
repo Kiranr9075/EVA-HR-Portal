@@ -8,3 +8,22 @@
 
 ### 3. AI Assistant
 ![EVA AI Assistant](docs/ai-assistant.png)
+
+
+## System Architecture
+
+```mermaid
+flowchart TB
+    U["Admin / Employee"]
+    FE["React Frontend (Vite)"]
+    API["FastAPI Backend"]
+    AUTH["JWT Authentication"]
+    DB[("SQLite Database")]
+    AI["Ollama Local AI (Qwen 2.5 0.5B)"]
+
+    U --> FE
+    FE <-->|HTTP / JSON| API
+    API --> AUTH
+    AUTH --> DB
+    API <-->|AI requests| AI
+```
