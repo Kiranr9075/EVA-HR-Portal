@@ -1,3 +1,4 @@
+![EVA Backend Tests](https://github.com/Kiranr9075/EVA-HR-Portal/actions/workflows/backend-tests.yml/badge.svg)
 # EVA – AI-Powered HR Management Portal
 
 EVA is a web-based Human Resource Management Portal built using React and FastAPI. It helps manage employee information, attendance, leave requests, payroll, HR policies, and recruitment through a centralized dashboard.
@@ -103,4 +104,8 @@ Frontend: `http://localhost:5173`
 
 ## Project Status
 
-Core HR modules and recruitment features have been implemented and tested locally. Cloud deployment and CI/CD integration are planned future improvements.
+- Core HR modules and recruitment features implemented.
+- Backend automated testing implemented using Pytest and HTTPX.
+- GitHub Actions CI workflow configured and passing.
+- Docker configuration prepared; local Docker testing pending.
+- AWS cloud deployment and Terraform infrastructure deployment are planned.

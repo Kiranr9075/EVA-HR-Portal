@@ -41,3 +41,7 @@ env/
 # Backup files
 frontend/src/App backup2.jsx
 frontend/src/App_backup.jsx
+
+# Docker
+.env
+*.tar

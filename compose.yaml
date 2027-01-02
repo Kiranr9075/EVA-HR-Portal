@@ -1,0 +1,26 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    ports:
+      - "8001:8001"
+    environment:
+      EVA_SECRET_KEY: ${EVA_SECRET_KEY}
+      EVA_DATABASE_URL: sqlite:////app/data/eva.db
+    volumes:
+      - eva_data:/app/data
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+      args:
+        VITE_API_URL: ""
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+
+volumes:
+  eva_data:

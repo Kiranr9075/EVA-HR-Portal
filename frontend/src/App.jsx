@@ -22,7 +22,7 @@ import {
 } from "lucide-react";
 import "./App.css";
 
-const API = "http://127.0.0.1:8001";
+const API = import.meta.env.VITE_API_URL ?? "http://127.0.0.1:8001";
 axios.interceptors.request.use((config) => {
   const token = localStorage.getItem("evaToken");
 
